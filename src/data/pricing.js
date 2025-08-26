@@ -31,9 +31,9 @@ export const pricingTiers = [
       "Salesforce integration*",
     ],
     popular: true,
-    imageUrl: "/assets/images/template/money.svg",
+    imageUrl: "/listr_website/assets/images/template/money.svg",
     imageAlt: "money",
-    darkImageUrl: "/assets/images/template/money-dark.svg",
+    darkImageUrl: "/listr_website/assets/images/template/money-dark.svg",
     darkImageAlt: "money-dark",
   },
 ];

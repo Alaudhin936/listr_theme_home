@@ -40,9 +40,8 @@ export default function Nav2() {
                     <div key={index}>
                       <Link
                         to={page.href}
-                        className={`vstack p-1 text-none text-center rounded-1-5 hover:bg-gray-600 hover:bg-opacity-5 dark:hover:bg-white duration-150 ${
-                          pathname == page.href ? "menuActiveBg" : ""
-                        } `}
+                        className={`vstack p-1 text-none text-center rounded-1-5 hover:bg-gray-600 hover:bg-opacity-5 dark:hover:bg-white duration-150 ${pathname == page.href ? "menuActiveBg" : ""
+                          } `}
                       >
                         <div className="featured-image panel border shadow-xs rounded-1 overflow-hidden">
                           <img
@@ -210,7 +209,7 @@ export default function Nav2() {
                     <img
                       className="media-cover image uc-transition-scale-up uc-transition-opaque"
                       alt="Image"
-                      src="/assets/images/common/login.webp"
+                      src="/listr_website/assets/images/common/login.webp"
                       width="1500"
                       height="1000"
                     />

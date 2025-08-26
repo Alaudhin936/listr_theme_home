@@ -11,7 +11,7 @@ export default function Hero() {
       <div
         className="position-cover opacity-70 bg-contain"
         style={{ backgroundPosition: "50% 85%" }}
-        data-src="/assets/images/template/pricing-06-bg-masked.png"
+        data-src="/listr_website/assets/images/template/pricing-06-bg-masked.png"
         data-uc-img=""
       />
       <div className="position-cover bg-gradient-to-t from-gray-800 via-transparent to-gray-900" />
@@ -44,7 +44,7 @@ export default function Hero() {
                       className="w-48px lg:w-80px me-4"
                       alt="user-cursor"
                       data-anime="loop: true; translateX: [-80,80]; translateY: [-80,80]; easing: easeOutElastic(1, .8); direction: 'alternate'; duration: 10000; delay: 1000;"
-                      src="/assets/images/template/user-cursor-1.svg"
+                      src="/listr_website/assets/images/template/user-cursor-1.svg"
                       width="96"
                       height="106"
                     />
@@ -57,7 +57,7 @@ export default function Hero() {
                       className="w-48px lg:w-80px"
                       alt="user-cursor"
                       data-anime="loop: true; translateX: [-80,80]; translateY: [-80,80]; easing: easeOutElastic(1, .8); direction: 'alternate'; duration: 5000; delay: 4000;"
-                      src="/assets/images/template/user-cursor-3.svg"
+                      src="/listr_website/assets/images/template/user-cursor-3.svg"
                       width="94"
                       height="108"
                     />
@@ -69,7 +69,7 @@ export default function Hero() {
                     </span>
                   </div>
                   <h1 className="h1 sm:display-6 md:display-5 lg:display-4 xl:display-3 m-0 text-white">
-                    Simplify land sales with
+                    Simplify Property sales with
                     <span className="d-inline-flex px-1 bg-secondary text-primary -rotate-1 lg:-rotate-2 rounded-1 lg:rounded-1-5">
                       trusted agents
                     </span>
@@ -77,11 +77,10 @@ export default function Hero() {
                     now or never!
                   </h1>
                   <p className="fs-5 xl:fs-4 text-black dark:text-white d-none md:d-block">
-                    Easily showcase land and plots,
-                    with hundreds of pre-designed
+                    Easily Manage Properties with our Prebuilt Easy to Use System
                   </p>
                   <Link
-                    to={`/page-pricing`}
+                    to="#"
                     className="btn btn-md lg:btn-lg btn-primary min-w-150px mt-2"
                   >
                     <span>Get started</span>
@@ -104,7 +103,7 @@ export default function Hero() {
                     <img
                       className="shadow-md lg:shadow-lg"
                       alt="app-dashboard"
-                      src="/assets/images/common/dashboard_view.png"
+                      src="/listr_website/assets/images/common/dashboard_view.png"
                       width="1280"
                       height="853"
                     />
@@ -114,7 +113,7 @@ export default function Hero() {
                       className="w-100px text-primary lg:rounded-2 shadow-xl"
                       alt="app-dashboard-helper-1"
                       data-anime="scale: [0.5, 1]; opacity: [0, 1]; easing: easeOutCubic; duration: 500; delay: 250;"
-                      src="/assets/images/template/app-dashboard-helper-1.png"
+                      src="/listr_website/assets/images/template/app-dashboard-helper-1.png"
                       width="306"
                       height="583"
                     />
@@ -127,7 +126,7 @@ export default function Hero() {
                       className="w-48px lg:w-80px"
                       alt="user-cursor"
                       data-anime="loop: true; translateX: [-80,80]; translateY: [-80,80]; easing: easeOutElastic(1, .8); direction: 'alternate'; duration: 8000; delay: 3000;"
-                      src="/assets/images/template/user-cursor-2.svg"
+                      src="/listr_website/assets/images/template/user-cursor-2.svg"
                       width="96"
                       height="106"
                     />
@@ -140,7 +139,7 @@ export default function Hero() {
                       className="w-48px lg:w-80px"
                       alt="user-cursor"
                       data-anime="loop: true; translateX: [-80,80]; translateY: [-80,80]; easing: easeOutElastic(1, .8); direction: 'alternate'; duration: 7000; delay: 2000;"
-                      src="/assets/images/template/user-cursor-4.svg"
+                      src="/listr_website/assets/images/template/user-cursor-4.svg"
                       width="94"
                       height="108"
                     />

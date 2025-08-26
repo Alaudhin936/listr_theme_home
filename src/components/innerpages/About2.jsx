@@ -17,14 +17,14 @@ export default function About2() {
             <img
               className="w-150px xl:w-250px d-block dark:d-none"
               alt="walking"
-              src="/assets/images/template/walking.svg"
+              src="/listr_website/assets/images/template/walking.svg"
               width="224"
               height="226"
             />
             <img
               className="w-150px xl:w-250px d-none dark:d-block"
               alt="walking-dark"
-              src="/assets/images/template/walking-dark.svg"
+              src="/listr_website/assets/images/template/walking-dark.svg"
               width="224"
               height="227"
             />

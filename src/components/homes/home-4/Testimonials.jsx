@@ -33,14 +33,14 @@ export default function Testimonials() {
                                   <img
                                     className="w-128px dark:d-none"
                                     alt="Brand"
-                                    src="/assets/images/brands/brand-08.svg"
+                                    src="/listr_website/assets/images/brands/brand-08.svg"
                                     width="163"
                                     height="48"
                                   />
                                   <img
                                     className="w-128px d-none dark:d-inline-flex"
                                     alt="Brand"
-                                    src="/assets/images/brands/brand-08-dark.svg"
+                                    src="/listr_website/assets/images/brands/brand-08-dark.svg"
                                     width="163"
                                     height="48"
                                   />
@@ -73,7 +73,7 @@ export default function Testimonials() {
                               <img
                                 className="media-cover image uc-transition-scale-up uc-transition-opaque"
                                 alt="image"
-                                src="/assets/images/common/login.webp"
+                                src="/listr_website/assets/images/common/login.webp"
                                 width="1500"
                                 height="1000"
                               />
@@ -106,7 +106,7 @@ export default function Testimonials() {
       <ModalVideo
         channel="custom"
         isOpen={isOpen}
-        url="/assets/images/media/lexend_vid.webm"
+        url="/listr_website/assets/images/media/lexend_vid.webm"
         onClose={() => setOpen(false)}
       />
     </>

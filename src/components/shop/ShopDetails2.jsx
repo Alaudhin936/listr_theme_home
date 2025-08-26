@@ -10,28 +10,28 @@ import { Link } from "react-router-dom";
 const images = [
   {
     alt: "Disney Toys",
-    src: "/assets/images/common/products/img-08.jpg",
+    src: "/listr_website/assets/images/common/products/img-08.jpg",
     width: 1280,
     height: 1707,
     caption: "Disney Toys",
   },
   {
     alt: "Disney Toys",
-    src: "/assets/images/common/products/img-17.jpg",
+    src: "/listr_website/assets/images/common/products/img-17.jpg",
     width: 1280,
     height: 1924,
     caption: "Disney Toys",
   },
   {
     alt: "Disney Toys",
-    src: "/assets/images/common/products/img-18.jpg",
+    src: "/listr_website/assets/images/common/products/img-18.jpg",
     width: 1280,
     height: 1924,
     caption: "Disney Toys",
   },
   {
     alt: "Disney Toys",
-    src: "/assets/images/common/products/img-19.jpg",
+    src: "/listr_website/assets/images/common/products/img-19.jpg",
     width: 1280,
     height: 1924,
     caption: "Disney Toys",

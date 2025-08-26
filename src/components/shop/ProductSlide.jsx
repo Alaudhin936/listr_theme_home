@@ -4,49 +4,49 @@ import { Swiper, SwiperSlide } from "swiper/react";
 
 import { Gallery, Item } from "react-photoswipe-gallery";
 const imageSources = [
-  "/assets/images/common/products/img-08.jpg",
-  "/assets/images/common/products/img-17.jpg",
-  "/assets/images/common/products/img-18.jpg",
-  "/assets/images/common/products/img-19.jpg",
-  "/assets/images/common/products/img-20.jpg",
-  "/assets/images/common/products/img-21.jpg",
-  "/assets/images/common/products/img-22.jpg",
+  "/listr_website/assets/images/common/products/img-08.jpg",
+  "/listr_website/assets/images/common/products/img-17.jpg",
+  "/listr_website/assets/images/common/products/img-18.jpg",
+  "/listr_website/assets/images/common/products/img-19.jpg",
+  "/listr_website/assets/images/common/products/img-20.jpg",
+  "/listr_website/assets/images/common/products/img-21.jpg",
+  "/listr_website/assets/images/common/products/img-22.jpg",
 ];
 
 const imageItems = [
   {
-    src: "/assets/images/common/products/img-08.jpg",
-    href: "/assets/images/common/products/img-08.jpg",
+    src: "/listr_website/assets/images/common/products/img-08.jpg",
+    href: "/listr_website/assets/images/common/products/img-08.jpg",
     alt: "Disney Toys",
   },
   {
-    src: "/assets/images/common/products/img-17.jpg",
-    href: "/assets/images/common/products/img-17.jpg",
+    src: "/listr_website/assets/images/common/products/img-17.jpg",
+    href: "/listr_website/assets/images/common/products/img-17.jpg",
     alt: "Disney Toys",
   },
   {
-    src: "/assets/images/common/products/img-18.jpg",
-    href: "/assets/images/common/products/img-18.jpg",
+    src: "/listr_website/assets/images/common/products/img-18.jpg",
+    href: "/listr_website/assets/images/common/products/img-18.jpg",
     alt: "Disney Toys",
   },
   {
-    src: "/assets/images/common/products/img-19.jpg",
-    href: "/assets/images/common/products/img-19.jpg",
+    src: "/listr_website/assets/images/common/products/img-19.jpg",
+    href: "/listr_website/assets/images/common/products/img-19.jpg",
     alt: "Disney Toys",
   },
   {
-    src: "/assets/images/common/products/img-20.jpg",
-    href: "/assets/images/common/products/img-20.jpg",
+    src: "/listr_website/assets/images/common/products/img-20.jpg",
+    href: "/listr_website/assets/images/common/products/img-20.jpg",
     alt: "Disney Toys",
   },
   {
-    src: "/assets/images/common/products/img-21.jpg",
-    href: "/assets/images/common/products/img-21.jpg",
+    src: "/listr_website/assets/images/common/products/img-21.jpg",
+    href: "/listr_website/assets/images/common/products/img-21.jpg",
     alt: "Disney Toys",
   },
   {
-    src: "/assets/images/common/products/img-22.jpg",
-    href: "/assets/images/common/products/img-22.jpg",
+    src: "/listr_website/assets/images/common/products/img-22.jpg",
+    href: "/listr_website/assets/images/common/products/img-22.jpg",
     alt: "Disney Toys",
   },
 ];

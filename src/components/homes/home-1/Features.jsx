@@ -77,7 +77,7 @@ export default function Features() {
                             <img
                               className="media-cover image"
                               alt="Share tools quickly and confidently in minutes"
-                              src="/assets/images/template/feature-image-02.jpg"
+                              src="/listr_website/assets/images/template/feature-image-02.jpg"
                               width="1200"
                               height="1200"
                             />
@@ -124,7 +124,7 @@ export default function Features() {
                             <img
                               className="media-cover image"
                               alt="Connect every part of your entire business"
-                              src="/assets/images/template/feature-image-03.jpg"
+                              src="/listr_website/assets/images/template/feature-image-03.jpg"
                               width="1200"
                               height="1200"
                             />
@@ -168,7 +168,7 @@ export default function Features() {
                             <img
                               className="media-cover image"
                               alt="Maintain compliance and control your apps"
-                              src="/assets/images/template/feature-image-01.jpg"
+                              src="/listr_website/assets/images/template/feature-image-01.jpg"
                               width="1200"
                               height="1200"
                             />
@@ -214,7 +214,7 @@ export default function Features() {
                             <img
                               className="media-cover image"
                               alt="Review quickly and confidently"
-                              src="/assets/images/template/feature-image-04.jpg"
+                              src="/listr_website/assets/images/template/feature-image-04.jpg"
                               width="1200"
                               height="1200"
                             />

@@ -43,7 +43,7 @@ export const accordionItems2 = [
   {
     id: 23,
     title: "Manage tasks",
-    icon: "/assets/images/common/icons/zap.svg",
+    icon: "/listr_website/assets/images/common/icons/zap.svg",
     content:
       "Offers a unified platform that fosters innovation while providing end-to-end data management.",
     isOpen: false,
@@ -51,7 +51,7 @@ export const accordionItems2 = [
   {
     id: 25,
     title: "Set priorities",
-    icon: "/assets/images/common/icons/target.svg",
+    icon: "/listr_website/assets/images/common/icons/target.svg",
     content:
       "Providing end-to-end data management. See how we help your team solve today’s biggest challenges.",
     isOpen: false,
@@ -59,7 +59,7 @@ export const accordionItems2 = [
   {
     id: 27,
     title: "Collaborate with your team",
-    icon: "/assets/images/common/icons/settings.svg",
+    icon: "/listr_website/assets/images/common/icons/settings.svg",
     content:
       "Our shared team inboxes keep everyone on the same page and in the loop.",
     isOpen: true,

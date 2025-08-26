@@ -1,8 +1,8 @@
 export const panels = [
   {
     id: 1,
-    lightIcon: "/assets/images/template/icon-location.svg",
-    darkIcon: "/assets/images/template/icon-location-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-location.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-location-dark.svg",
     altText: "location-icon",
     title: "Visit us",
     description: "Don Valley, Toronto, CA",
@@ -11,8 +11,8 @@ export const panels = [
   },
   {
     id: 2,
-    lightIcon: "/assets/images/template/icon-chat.svg",
-    darkIcon: "/assets/images/template/icon-chat-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-chat.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-chat-dark.svg",
     altText: "chat-icon",
     title: "Via chat",
     description: "Get instant answers.",
@@ -21,8 +21,8 @@ export const panels = [
   },
   {
     id: 3,
-    lightIcon: "/assets/images/template/icon-internet.svg",
-    darkIcon: "/assets/images/template/icon-internet-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-internet.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-internet-dark.svg",
     altText: "internet-icon",
     title: "Report Issue",
     description: "Get priority support.",
@@ -31,8 +31,8 @@ export const panels = [
   },
   {
     id: 4,
-    lightIcon: "/assets/images/template/icon-community.svg",
-    darkIcon: "/assets/images/template/icon-community-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-community.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-community-dark.svg",
     altText: "community-icon",
     title: "Our community",
     description: "Connect with users.",
@@ -44,8 +44,8 @@ export const panels = [
 export const horizontalPanels = [
   {
     id: 1,
-    lightIcon: "/assets/images/template/icon-location.svg",
-    darkIcon: "/assets/images/template/icon-location-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-location.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-location-dark.svg",
     altText: "location-icon",
     title: "Our office",
     description: "Don Valley, Toronto",
@@ -54,8 +54,8 @@ export const horizontalPanels = [
   },
   {
     id: 2,
-    lightIcon: "/assets/images/template/icon-chat.svg",
-    darkIcon: "/assets/images/template/icon-chat-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-chat.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-chat-dark.svg",
     altText: "chat-icon",
     title: "Via chat",
     description: "Get instant answers.",
@@ -64,8 +64,8 @@ export const horizontalPanels = [
   },
   {
     id: 3,
-    lightIcon: "/assets/images/template/icon-internet.svg",
-    darkIcon: "/assets/images/template/icon-internet-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-internet.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-internet-dark.svg",
     altText: "internet-icon",
     title: "Report Issue",
     description: "Get priority support.",
@@ -74,8 +74,8 @@ export const horizontalPanels = [
   },
   {
     id: 4,
-    lightIcon: "/assets/images/template/icon-community.svg",
-    darkIcon: "/assets/images/template/icon-community-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-community.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-community-dark.svg",
     altText: "community-icon",
     title: "Our community",
     description: "Connect with users.",

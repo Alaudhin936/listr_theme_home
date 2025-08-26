@@ -1,8 +1,8 @@
 export const panelData = [
   {
     id: 1,
-    lightIcon: "/assets/images/template/icon-diamond.svg",
-    darkIcon: "/assets/images/template/icon-diamond-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-diamond.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-diamond-dark.svg",
     altText: "impact-icon",
     title: "Make an impact",
     description:
@@ -10,8 +10,8 @@ export const panelData = [
   },
   {
     id: 2,
-    lightIcon: "/assets/images/template/icon-trophy.svg",
-    darkIcon: "/assets/images/template/icon-trophy-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-trophy.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-trophy-dark.svg",
     altText: "crown-icon",
     title: "Learn",
     description:
@@ -19,8 +19,8 @@ export const panelData = [
   },
   {
     id: 3,
-    lightIcon: "/assets/images/template/icon-crown.svg",
-    darkIcon: "/assets/images/template/icon-crown-dark.svg",
+    lightIcon: "/listr_website/assets/images/template/icon-crown.svg",
+    darkIcon: "/listr_website/assets/images/template/icon-crown-dark.svg",
     altText: "empathy-icon",
     title: "Empathy",
     description:
@@ -31,7 +31,7 @@ export const panelData = [
 export const features = [
   {
     id: 4,
-    imgSrc: "/assets/images/template/feature-01.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-01.svg",
     imgAlt: "Share tools quickly and confidently in minutes",
     title: "Share tools quickly and confidently in minutes",
     description:
@@ -39,7 +39,7 @@ export const features = [
   },
   {
     id: 5,
-    imgSrc: "/assets/images/template/feature-02.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-02.svg",
     imgAlt: "Connect every part of your entire business",
     title: "Connect every part of your entire business",
     description:
@@ -49,7 +49,7 @@ export const features = [
   },
   {
     id: 6,
-    imgSrc: "/assets/images/template/feature-03.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-03.svg",
     imgAlt: "Maintain compliance and control your apps",
     title: "Maintain compliance and control your apps",
     description:
@@ -91,21 +91,21 @@ export const features2 = [
 export const features3 = [
   {
     id: 1,
-    imgSrc: "/assets/images/template/feature-01.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-01.svg",
     altText: "Share tools quickly and confidently in minutes",
     step: "01.",
     title: "Share tools quickly and confidently in minutes",
     description: `This powerful tool eliminates the need to leave Salesforce to get things done as I can create a custom proposal with dynamic pricing tables. You can also customize your own dynamic versions.`,
     testimonial: {
       quote: `“Most of our time used to be taken up by administrative work whereas now we can focus on building out programs to help our employees.”`,
-      imgSrc: "/assets/images/avatars/01.png",
+      imgSrc: "/listr_website/assets/images/avatars/01.png",
       name: "Mark Zellers",
       role: "Director of Human Resources.",
     },
   },
   {
     id: 2,
-    imgSrc: "/assets/images/template/feature-02.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-02.svg",
     altText: "Connect every part of your entire business",
     step: "02.",
     title: "Connect every part of your entire business",
@@ -116,35 +116,35 @@ export const features3 = [
     },
     testimonial: {
       quote: `“I can create a custom proposal with dynamic pricing tables, and get approval from my boss all within 36 minutes.”`,
-      imgSrc: "/assets/images/avatars/02.png",
+      imgSrc: "/listr_website/assets/images/avatars/02.png",
       name: "Matt Henderson",
       role: "Client Success Manager",
     },
   },
   {
     id: 3,
-    imgSrc: "/assets/images/template/feature-03.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-03.svg",
     altText: "Maintain compliance and control your apps",
     step: "03.",
     title: "Maintain compliance and control your apps",
     description: `Improve security and trust with built-in legally binding e-Signatures. Create pre-approved templates, content blocks and lock all legal information to prevent costly mistakes.`,
     testimonial: {
       quote: `“This powerful tool eliminates the need to leave Salesforce to get things done.”`,
-      imgSrc: "/assets/images/avatars/04.png",
+      imgSrc: "/listr_website/assets/images/avatars/04.png",
       name: "Natalia Larsson",
       role: "Director of Sales Operations",
     },
   },
   {
     id: 4,
-    imgSrc: "/assets/images/template/feature-04.svg",
+    imgSrc: "/listr_website/assets/images/template/feature-04.svg",
     altText: "Review quickly and confidently",
     step: "04.",
     title: "Review quickly and confidently",
     description: `Get real-time access to approvals, comments and version tracking. Smart features like variables and conditional logic help you eliminate Tool errors.`,
     testimonial: {
       quote: `“We are based in Europe and the latest Data Protection Regulation forces us to look for service suppliers than comply with this regulation.”`,
-      imgSrc: "/assets/images/avatars/03.png",
+      imgSrc: "/listr_website/assets/images/avatars/03.png",
       name: "Sarah Edrissi",
       role: "Lead Marketing",
     },
@@ -192,7 +192,7 @@ export const features4 = [
 
 export const featureItems = [
   {
-    imageSrc: "/assets/images/template/home-four-feature-01.png",
+    imageSrc: "/listr_website/assets/images/template/home-four-feature-01.png",
     altText: "Ensuring timely delivery and maximum efficiency",
     title: "Ensuring timely delivery and maximum efficiency",
     description:
@@ -202,7 +202,7 @@ export const featureItems = [
     reverseOrder: false,
   },
   {
-    imageSrc: "/assets/images/template/home-four-feature-02.png",
+    imageSrc: "/listr_website/assets/images/template/home-four-feature-02.png",
     altText: "No more digging endless reports and spreadsheets",
     title: "No more digging endless reports and spreadsheets",
     description:
@@ -212,7 +212,7 @@ export const featureItems = [
     reverseOrder: true,
   },
   {
-    imageSrc: "/assets/images/template/home-four-feature-03.png",
+    imageSrc: "/listr_website/assets/images/template/home-four-feature-03.png",
     altText: "Share files, and communicate with your team in real-time",
     title: "Share files, and communicate with your team in real-time",
     description:
@@ -222,7 +222,7 @@ export const featureItems = [
     reverseOrder: false,
   },
   {
-    imageSrc: "/assets/images/template/home-four-feature-04.png",
+    imageSrc: "/listr_website/assets/images/template/home-four-feature-04.png",
     altText: "Collaboration is made seamless with Lexend",
     title: "Collaboration is made seamless with Lexend",
     description:
@@ -236,7 +236,7 @@ export const featureItems = [
 export const featureItems2 = [
   {
     order: "order-1 lg:order-0",
-    iconSrc: "/assets/images/common/icons/zap.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/zap.svg",
     alt: "feature-icon",
     title: "Fast and Reliable",
     description:
@@ -244,7 +244,7 @@ export const featureItems2 = [
   },
   {
     order: "order-0",
-    iconSrc: "/assets/images/common/icons/database.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/database.svg",
     alt: "feature-icon",
     title: "Discover Data Everywhere",
     description:
@@ -254,7 +254,7 @@ export const featureItems2 = [
   },
   {
     order: "order-2 sm:order-1 lg:order-0",
-    iconSrc: "/assets/images/common/icons/puzzle.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/puzzle.svg",
     alt: "feature-icon",
     title: "Enrich Data with Context",
     description:
@@ -262,7 +262,7 @@ export const featureItems2 = [
   },
   {
     order: "order-1 lg:order-0",
-    iconSrc: "/assets/images/common/icons/target.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/target.svg",
     alt: "feature-icon",
     title: "Risk Management",
     description:
@@ -272,7 +272,7 @@ export const featureItems2 = [
   },
   {
     order: "order-3 lg:order-0",
-    iconSrc: "/assets/images/common/icons/line-chart.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/line-chart.svg",
     alt: "feature-icon",
     title: "Privacy Compliance",
     description:
@@ -280,7 +280,7 @@ export const featureItems2 = [
   },
   {
     order: "order-2 lg:order-0",
-    iconSrc: "/assets/images/common/icons/settings.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/settings.svg",
     alt: "feature-icon",
     title: "Third-Party Management",
     description:
@@ -292,37 +292,37 @@ export const featureItems2 = [
 
 export const features5 = [
   {
-    iconSrc: "/assets/images/common/icons/zap.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/zap.svg",
     alt: "feature-icon",
     title: "Drag-and-Drop Interface",
   },
   {
-    iconSrc: "/assets/images/common/icons/database.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/database.svg",
     alt: "feature-icon",
     title: "Pre-Designed Templates",
   },
   {
-    iconSrc: "/assets/images/common/icons/puzzle.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/puzzle.svg",
     alt: "feature-icon",
     title: "Fully Responsive Design",
   },
   {
-    iconSrc: "/assets/images/common/icons/target.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/target.svg",
     alt: "feature-icon",
     title: "Website Customization",
   },
   {
-    iconSrc: "/assets/images/common/icons/line-chart.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/line-chart.svg",
     alt: "feature-icon",
     title: "UI Elements Library",
   },
   {
-    iconSrc: "/assets/images/common/icons/settings.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/settings.svg",
     alt: "feature-icon",
     title: "Global & Local Styles",
   },
   {
-    iconSrc: "/assets/images/common/icons/puzzle.svg",
+    iconSrc: "/listr_website/assets/images/common/icons/puzzle.svg",
     alt: "feature-icon",
     title: "Third-Party Integrations",
   },
@@ -331,22 +331,22 @@ export const features5 = [
 export const features6 = [
   {
     id: 1,
-    imgSrc: "/assets/images/lands/hotlist.png",
+    imgSrc: "/listr_website/assets/images/lands/hotlist.png",
     imgAlt: "Seamless Hotlist & Appraisal Tools",
     title: "Seamless Hotlist & Appraisal Tools",
     description:
       "Quickly find investment-worthy properties, compare options, and manage client interactions efficiently.", link: null,
   }, {
     id: 2,
-    imgSrc: "/assets/images/lands/verified_lists.png",
+    imgSrc: "/listr_website/assets/images/lands/verified_lists.png",
     imgAlt: "Verified Listings Only",
     title: "Verified Listings Only",
     description:
       "Every property on our platform is carefully vetted to ensure authenticity and accuracy. No surprises, no wasted time.", link: null,
   },
-   {
+  {
     id: 3,
-    imgSrc: "/assets/images/lands/support.png",
+    imgSrc: "/listr_website/assets/images/lands/support.png",
     imgAlt: "Personalized Support",
     title: "Personalized Support",
     description:
@@ -354,7 +354,7 @@ export const features6 = [
   },
   {
     id: 4,
-    imgSrc: "/assets/images/lands/agents.png",
+    imgSrc: "/listr_website/assets/images/lands/agents.png",
     imgAlt: "Trusted Agents & Brokers",
     title: "Trusted Agents & Brokers",
     description:

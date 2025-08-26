@@ -2,202 +2,32 @@ export const menuItems = [
   {
     id: 1,
     label: "Home",
-    subItems: [
-      {
-        href: "/",
-        label: "Home 1",
-      },
-      {
-        href: "/home-2",
-        label: "Home 2",
-      },
-      {
-        href: "/home-3",
-        label: "Home 3",
-      },
-      {
-        href: "/home-4",
-        label: "Home 4",
-      },
-      {
-        href: "/home-5",
-        label: "Home 5",
-      },
-      {
-        href: "/home-6",
-        label: "Home 6",
-      },
-      {
-        href: "/rtl",
-        label: "Home RTL",
-      },
-    ],
+    href:"#home"
   },
   {
     id: 2,
-    href: "/page-features",
+    href: "#features",
     label: "Features",
   },
   {
     id: 3,
-    href: "/page-pricing",
+    href: "#pricing",
     label: "Pricing",
   },
   {
     id: 4,
-    href: "/page-about",
+    href: "#about",
     label: "About",
   },
-  {
-    id: 5,
-    href: "/page-career",
-    label: "Career",
+    {
+    id: 4,
+    href: "#clients_feedback",
+    label: "Reviews",
   },
   {
     id: 6,
-    href: "/page-contact",
+    href: "#contact",
     label: "Contact",
-  },
-  {
-    id: 7,
-    label: "Inner Pages",
-    subItems: [
-      {
-        label: "Blog",
-        subItems: [
-          {
-            href: "/blog",
-            label: "Full Width",
-          },
-          {
-            href: "/blog-2cols/1",
-            label: "Grid 2 Cols",
-          },
-          {
-            href: "/blog-3cols/1",
-            label: "Grid 3 Cols",
-          },
-          {
-            href: "/blog-4cols/1",
-            label: "Grid 4 Cols",
-          },
-        ],
-      },
-      {
-        label: "Blog - detail",
-        subItems: [
-          {
-            href: "/blog-details/1",
-            label: "Blog detail",
-          },
-          {
-            href: "/blog-details-2/1",
-            label: "Blog detail - v2",
-          },
-        ],
-      },
-      {
-        label: "Useful pages",
-        subItems: [
-          {
-            href: "/sign-up",
-            label: "Sign up",
-          },
-          {
-            href: "/sign-in",
-            label: "Sign in",
-          },
-          {
-            href: "/reset-password",
-            label: "Reset password",
-          },
-          {
-            href: "/page-not-found",
-            label: "404 page",
-          },
-          {
-            href: "/coming-soon",
-            label: "Coming soon",
-          },
-        ],
-      },
-      {
-        label: "Other pages",
-        subItems: [
-          {
-            href: "/page-terms",
-            label: "FAQ",
-          },
-          {
-            href: "/page-terms",
-            label: "Terms of use",
-          },
-          {
-            href: "/page-privacy",
-            label: "Privacy policy",
-          },
-        ],
-      },
-    ],
-  },
-  {
-    id: 8,
-    label: "Shop",
-    subItems: [
-      {
-        label: "Shop layouts",
-        subItems: [
-          {
-            href: "/shop",
-            label: "Shop 4 cols",
-          },
-          {
-            href: "/shop-3",
-            label: "Shop 3 cols",
-          },
-          {
-            href: "/shop-2",
-            label: "Shop 2 cols",
-          },
-          {
-            href: "/shop-sidebar",
-            label: "Shop with sidebar",
-          },
-        ],
-      },
-      {
-        href: "/shop-category/demo",
-        label: "Archive category",
-      },
-      {
-        href: "/shop-product-detail/2",
-        label: "Product detail",
-      },
-      {
-        href: "/shop-product-detail-2/2",
-        label: "Product detail - v2",
-      },
-      {
-        href: "/shop-cart",
-        label: "Cart",
-      },
-      {
-        href: "/shop-cart-2",
-        label: "Cart - v2",
-      },
-      {
-        href: "/shop-checkout",
-        label: "Checkout",
-      },
-      {
-        href: "/shop-checkout-2",
-        label: "Checkout - v2",
-      },
-      {
-        href: "/shop-order",
-        label: "Order confirmation",
-      },
-    ],
   },
 ];
 
@@ -495,49 +325,49 @@ export const mainPages = [
   {
     href: "/",
     alt: "Home - 01",
-    src: "/assets/images/demos/screenshots/index.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/index.jpg",
     title: "Home 1",
   },
   {
     href: "/home-2",
     alt: "Home - 02",
-    src: "/assets/images/demos/screenshots/index-2.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/index-2.jpg",
     title: "Home 2",
   },
   {
     href: "/home-3",
     alt: "Home - 03",
-    src: "/assets/images/demos/screenshots/index-3.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/index-3.jpg",
     title: "Home 3",
   },
   {
     href: "/home-4",
     alt: "Home - 04",
-    src: "/assets/images/demos/screenshots/index-4.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/index-4.jpg",
     title: "Home 4",
   },
   {
     href: "/page-features",
     alt: "Features",
-    src: "/assets/images/demos/screenshots/page-features.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/page-features.jpg",
     title: "Features",
   },
   {
     href: "/page-pricing",
     alt: "Pricing",
-    src: "/assets/images/demos/screenshots/page-pricing.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/page-pricing.jpg",
     title: "Pricing",
   },
   {
     href: "/page-integrations",
     alt: "Integrations",
-    src: "/assets/images/demos/screenshots/page-integrations.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/page-integrations.jpg",
     title: "Integrations",
   },
   {
     href: "/page-about",
     alt: "About",
-    src: "/assets/images/demos/screenshots/page-about.jpg",
+    src: "/listr_website/assets/images/demos/screenshots/page-about.jpg",
     title: "About",
   },
 ];
@@ -625,35 +455,35 @@ export const homeLinks = [
     id: 1,
     href: "/",
     imgAlt: "Home - 01",
-    imgSrc: "/assets/images/demos/screenshots/index.jpg",
+    imgSrc: "/listr_website/assets/images/demos/screenshots/index.jpg",
     label: "SaaS",
   },
   {
     id: 2,
     href: "/home-2",
     imgAlt: "Home - 02",
-    imgSrc: "/assets/images/demos/screenshots/index-2.jpg",
+    imgSrc: "/listr_website/assets/images/demos/screenshots/index-2.jpg",
     label: "Startup",
   },
   {
     id: 3,
     href: "/home-3",
     imgAlt: "Home - 03",
-    imgSrc: "/assets/images/demos/screenshots/index-3.jpg",
+    imgSrc: "/listr_website/assets/images/demos/screenshots/index-3.jpg",
     label: "Software",
   },
   {
     id: 4,
     href: "/home-4",
     imgAlt: "Home - 04",
-    imgSrc: "/assets/images/demos/screenshots/index-4.jpg",
+    imgSrc: "/listr_website/assets/images/demos/screenshots/index-4.jpg",
     label: "Mobile Apps",
   },
   {
     id: 5,
     href: "/home-5",
     imgAlt: "Home - 05",
-    imgSrc: "/assets/images/demos/screenshots/index-5.jpg",
+    imgSrc: "/listr_website/assets/images/demos/screenshots/index-5.jpg",
     label: "Digital Agency",
   },
 ];

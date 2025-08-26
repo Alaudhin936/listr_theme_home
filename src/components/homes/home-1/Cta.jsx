@@ -24,7 +24,7 @@ export default function Cta() {
                   height={216}
                   alt="star-1"
                   data-uc-svg=""
-                  src="/assets/images/template/star-1.svg"
+                  src="/listr_website/assets/images/template/star-1.svg"
                 />
               </div>
               <div
@@ -37,7 +37,7 @@ export default function Cta() {
                   height={95}
                   alt="star-2"
                   data-uc-svg=""
-                  src="/assets/images/template/star-2.svg"
+                  src="/listr_website/assets/images/template/star-2.svg"
                 />
               </div>
             </div>
@@ -49,14 +49,14 @@ export default function Cta() {
                 <img
                   className="w-200px xl:w-250px d-block dark:d-none"
                   alt="talking"
-                  src="/assets/images/template/talking.svg"
+                  src="/listr_website/assets/images/template/talking.svg"
                   width="195"
                   height="254"
                 />
                 <img
                   className="w-200px xl:w-250px d-none dark:d-block"
                   alt="talking-dark"
-                  src="/assets/images/template/talking-dark.svg"
+                  src="/listr_website/assets/images/template/talking-dark.svg"
                   width="195"
                   height="254"
                 />
@@ -65,14 +65,14 @@ export default function Cta() {
                 <img
                   className="w-200px xl:w-250px d-block dark:d-none"
                   alt="chatting"
-                  src="/assets/images/template/chatting.svg"
+                  src="/listr_website/assets/images/template/chatting.svg"
                   width="255"
                   height="283"
                 />
                 <img
                   className="w-200px xl:w-250px d-none dark:d-block"
                   alt="chatting-dark"
-                  src="/assets/images/template/chatting-dark.svg"
+                  src="/listr_website/assets/images/template/chatting-dark.svg"
                   width="255"
                   height="283"
                 />

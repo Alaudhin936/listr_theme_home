@@ -20,7 +20,7 @@ export default function Hero() {
             height={216}
             alt="star-1"
             data-uc-svg=""
-            src="/assets/images/template/star-1.svg"
+            src="/listr_website/assets/images/template/star-1.svg"
           />
         </div>
         <div
@@ -33,7 +33,7 @@ export default function Hero() {
             height={95}
             alt="star-2"
             data-uc-svg=""
-            src="/assets/images/template/star-2.svg"
+            src="/listr_website/assets/images/template/star-2.svg"
           />
         </div>
         <div
@@ -43,14 +43,14 @@ export default function Hero() {
           <img
             className="w-56px xl:w-64px d-block dark:d-none"
             alt="icon-trophy"
-            src="/assets/images/template/icon-trophy.svg"
+            src="/listr_website/assets/images/template/icon-trophy.svg"
             width="100"
             height="100"
           />
           <img
             className="w-56px xl:w-64px d-none dark:d-block"
             alt="icon-trophy-dark"
-            src="/assets/images/template/icon-trophy-dark.svg"
+            src="/listr_website/assets/images/template/icon-trophy-dark.svg"
             width="100"
             height="100"
           />
@@ -62,14 +62,14 @@ export default function Hero() {
           <img
             className="w-56px xl:w-64px d-block dark:d-none"
             alt="icon-location"
-            src="/assets/images/template/icon-location.svg"
+            src="/listr_website/assets/images/template/icon-location.svg"
             width="100"
             height="100"
           />
           <img
             className="w-56px xl:w-64px d-none dark:d-block"
             alt="icon-location-dark"
-            src="/assets/images/template/icon-location-dark.svg"
+            src="/listr_website/assets/images/template/icon-location-dark.svg"
             width="100"
             height="100"
           />
@@ -81,14 +81,14 @@ export default function Hero() {
           <img
             className="w-56px xl:w-64px d-block dark:d-none"
             alt="icon-globe"
-            src="/assets/images/template/icon-globe.svg"
+            src="/listr_website/assets/images/template/icon-globe.svg"
             width="100"
             height="100"
           />
           <img
             className="w-56px xl:w-64px d-none dark:d-block"
             alt="icon-globe-dark"
-            src="/assets/images/template/icon-globe-dark.svg"
+            src="/listr_website/assets/images/template/icon-globe-dark.svg"
             width="100"
             height="100"
           />
@@ -100,14 +100,14 @@ export default function Hero() {
           <img
             className="w-56px xl:w-64px d-block dark:d-none"
             alt="icon-crown"
-            src="/assets/images/template/icon-crown.svg"
+            src="/listr_website/assets/images/template/icon-crown.svg"
             width="100"
             height="100"
           />
           <img
             className="w-56px xl:w-64px d-none dark:d-block"
             alt="icon-crown-dark"
-            src="/assets/images/template/icon-crown-dark.svg"
+            src="/listr_website/assets/images/template/icon-crown-dark.svg"
             width="100"
             height="100"
           />
@@ -119,14 +119,14 @@ export default function Hero() {
           <img
             className="w-56px xl:w-64px d-block dark:d-none"
             alt="icon-diamond"
-            src="/assets/images/template/icon-diamond.svg"
+            src="/listr_website/assets/images/template/icon-diamond.svg"
             width="100"
             height="100"
           />
           <img
             className="w-56px xl:w-64px d-none dark:d-block"
             alt="icon-diamond-dark"
-            src="/assets/images/template/icon-diamond-dark.svg"
+            src="/listr_website/assets/images/template/icon-diamond-dark.svg"
             width="100"
             height="100"
           />
@@ -138,14 +138,14 @@ export default function Hero() {
           <img
             className="w-56px xl:w-64px d-block dark:d-none"
             alt="icon-chat"
-            src="/assets/images/template/icon-chat.svg"
+            src="/listr_website/assets/images/template/icon-chat.svg"
             width="100"
             height="100"
           />
           <img
             className="w-56px xl:w-64px d-none dark:d-block"
             alt="icon-chat-dark"
-            src="/assets/images/template/icon-chat-dark.svg"
+            src="/listr_website/assets/images/template/icon-chat-dark.svg"
             width="100"
             height="100"
           />
@@ -193,7 +193,7 @@ export default function Hero() {
               <div className="panel text-center overflow-hidden rounded-3 border border-5 border-dark dark:border-white dark:border-opacity-20">
                 <img
                   alt="Main hero image"
-                  src="/assets/images/template/dashboard.jpg"
+                  src="/listr_website/assets/images/template/dashboard.jpg"
                   width="1440"
                   height="1024"
                 />
@@ -202,14 +202,14 @@ export default function Hero() {
                 <img
                   className="w-200px d-block dark:d-none"
                   alt="sitting"
-                  src="/assets/images/template/sitting.svg"
+                  src="/listr_website/assets/images/template/sitting.svg"
                   width="200"
                   height="238"
                 />
                 <img
                   className="w-200px d-none dark:d-block"
                   alt="sitting-dark"
-                  src="/assets/images/template/sitting-dark.svg"
+                  src="/listr_website/assets/images/template/sitting-dark.svg"
                   width="200"
                   height="239"
                 />

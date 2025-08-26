@@ -87,11 +87,18 @@ export default function MobileMenu() {
               className="h5 text-none text-gray-900 dark:text-white"
             >
               <img
-                className="w-32px"
+                className="dark:d-none"
                 alt="Lexend"
-                src="/assets/images/common/logo-mark.svg"
-                width="34"
-                height="34"
+                src="/listr_website/assets/images/listr_black.svg"
+                width="90"
+                height="50"
+              />
+              <img
+                className="d-none dark:d-block"
+                alt="Lexend"
+                src="/listr_website/assets/images/Listr.svg"
+                width="90"
+                height="50"
               />
             </Link>
           </div>
@@ -104,7 +111,7 @@ export default function MobileMenu() {
           </button>
         </header>
         <div className="panel">
-          <form
+          {/* <form
             onSubmit={(e) => e.preventDefault()}
             id="search-panel"
             className="form-icon-group vstack gap-1 mb-2 uc-sticky"
@@ -118,7 +125,7 @@ export default function MobileMenu() {
             <span className="form-icon text-gray">
               <i className="unicon-search icon-1" />
             </span>
-          </form>
+          </form> */}
           <div
             className="uc-sticky-placeholder"
             style={{ height: 40, width: 290, margin: "0px 0px 16px" }}
@@ -128,17 +135,16 @@ export default function MobileMenu() {
             {menuItems.map((item, index) => (
               <li
                 key={index}
-                className={`${item.subItems ? "uc-parent" : ""} ${
-                  activeParent1 == index ? "active" : ""
-                }`}
+                className={`${item.subItems ? "uc-parent" : ""} ${activeParent1 == index ? "active" : ""
+                  }`}
               >
                 {item.href ? (
-                  <Link
+                  <a
                     className={isMenuActive(item) ? "menuActive" : ""}
-                    to={item.href}
+                    href={item.href}
                   >
                     {item.label}
-                  </Link>
+                  </a>
                 ) : (
                   <>
                     <a
@@ -151,16 +157,14 @@ export default function MobileMenu() {
                     </a>
                     {item.subItems && (
                       <ul
-                        className={`uc-nav-sub ${
-                          activeParent1 == index ? "active" : ""
-                        }`}
+                        className={`uc-nav-sub ${activeParent1 == index ? "active" : ""
+                          }`}
                       >
                         {item.subItems.map((subItem, index2) => (
                           <li
                             key={index2}
-                            className={`${!subItem.href ? "uc-parent" : ""}  ${
-                              activeParent2 == index2 ? "active" : ""
-                            }`}
+                            className={`${!subItem.href ? "uc-parent" : ""}  ${activeParent2 == index2 ? "active" : ""
+                              }`}
                             role="presentation"
                           >
                             {subItem.href ? (
@@ -188,9 +192,8 @@ export default function MobileMenu() {
                                 </a>
                                 {subItem.subItems && (
                                   <ul
-                                    className={`uc-nav-sub ${
-                                      activeParent2 == index2 ? "active" : ""
-                                    }`}
+                                    className={`uc-nav-sub ${activeParent2 == index2 ? "active" : ""
+                                      }`}
                                   >
                                     {subItem.subItems.map((subItem, index3) => (
                                       <li
@@ -228,18 +231,7 @@ export default function MobileMenu() {
                 )}
               </li>
             ))}
-            <li className="hr opacity-10 my-1" />
-            <li>
-              <Link to={`/sign-up`}>Create an account</Link>
-            </li>
-            <li>
-              <Link to={`/sign-in`}>Log in</Link>
-            </li>
-            <li>
-              <a href="https://themeforest.net/user/ib-themes/portfolio">
-                Buy Template
-              </a>
-            </li>
+
           </ul>
           <ul className="social-icons nav-x mt-4">
             <li>

@@ -104,7 +104,7 @@ function App() {
       <Context>
         <ParallaxProvider>
           <Routes>
-            <Route path="/listr_website/">
+            <Route>
               <Route index element={<HomePage6 />} />
               <Route path="*" element={<NotFoundPage />} />
               <Route path="page-terms" element={<TermsPage />} />

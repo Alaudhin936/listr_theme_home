@@ -63,28 +63,28 @@ export default function Hero() {
                       <img
                         alt="Avatar-image"
                         className="w-40px h-40px rounded-circle border border-1 border-secondary dark:border-gray-900"
-                        src="/assets/images/avatars/02.jpg"
+                        src="/listr_website/assets/images/avatars/02.jpg"
                         width="96"
                         height="96"
                       />
                       <img
                         alt="Avatar-image"
                         className="w-40px h-40px rounded-circle border border-1 border-secondary dark:border-gray-900 ms-n2"
-                        src="/assets/images/avatars/05.png"
+                        src="/listr_website/assets/images/avatars/05.png"
                         width="150"
                         height="150"
                       />
                       <img
                         alt="Avatar-image"
                         className="w-40px h-40px rounded-circle border border-1 border-secondary dark:border-gray-900 ms-n2"
-                        src="/assets/images/avatars/02.png"
+                        src="/listr_website/assets/images/avatars/02.png"
                         width="150"
                         height="150"
                       />
                       <img
                         alt="Avatar-image"
                         className="w-40px h-40px rounded-circle border border-1 border-secondary dark:border-gray-900 ms-n2"
-                        src="/assets/images/avatars/01.jpg"
+                        src="/listr_website/assets/images/avatars/01.jpg"
                         width="96"
                         height="96"
                       />
@@ -96,7 +96,7 @@ export default function Hero() {
                             alt="star-rating"
                             className="w-20px text-yellow"
                             data-uc-svg=""
-                            src="/assets/images/common/star-rating.svg"
+                            src="/listr_website/assets/images/common/star-rating.svg"
                             width="20"
                             height="20"
                           />
@@ -106,7 +106,7 @@ export default function Hero() {
                             alt="star-rating"
                             className="w-20px text-yellow"
                             data-uc-svg=""
-                            src="/assets/images/common/star-rating.svg"
+                            src="/listr_website/assets/images/common/star-rating.svg"
                             width="20"
                             height="20"
                           />
@@ -116,7 +116,7 @@ export default function Hero() {
                             alt="star-rating"
                             className="w-20px text-yellow"
                             data-uc-svg=""
-                            src="/assets/images/common/star-rating.svg"
+                            src="/listr_website/assets/images/common/star-rating.svg"
                             width="20"
                             height="20"
                           />
@@ -126,7 +126,7 @@ export default function Hero() {
                             alt="star-rating"
                             className="w-20px text-yellow"
                             data-uc-svg=""
-                            src="/assets/images/common/star-rating.svg"
+                            src="/listr_website/assets/images/common/star-rating.svg"
                             width="20"
                             height="20"
                           />
@@ -136,7 +136,7 @@ export default function Hero() {
                             alt="star-rating"
                             className="w-20px text-yellow"
                             data-uc-svg=""
-                            src="/assets/images/common/star-rating.svg"
+                            src="/listr_website/assets/images/common/star-rating.svg"
                             width="20"
                             height="20"
                           />
@@ -161,7 +161,7 @@ export default function Hero() {
                     <img
                       className="media-cover image"
                       alt="image"
-                      src="/assets/images/template/hero-05.jpg"
+                      src="/listr_website/assets/images/template/hero-05.jpg"
                       width="1184"
                       height="1280"
                     />
@@ -174,7 +174,7 @@ export default function Hero() {
                     <img
                       alt="Countries"
                       data-anime="onscroll: .hero-scroll-scene; onscroll-offset: -200; onscroll-trigger: 0; onscroll-duration: 400%; translateY: [-100, 0];"
-                      src="/assets/images/template/hero-05-countries.png"
+                      src="/listr_website/assets/images/template/hero-05-countries.png"
                       width="710"
                       height="854"
                     />
@@ -187,7 +187,7 @@ export default function Hero() {
                     <img
                       alt="Account"
                       data-anime="onscroll: .hero-scroll-scene; onscroll-offset: -200; onscroll-trigger: 0; onscroll-duration: 400%; translateY: [100, 0];"
-                      src="/assets/images/template/hero-05-account.png"
+                      src="/listr_website/assets/images/template/hero-05-account.png"
                       width="605"
                       height="274"
                     />

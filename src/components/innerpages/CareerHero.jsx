@@ -18,7 +18,7 @@ export default function CareerHero() {
             height={216}
             alt="star-1"
             data-uc-svg=""
-            src="/assets/images/template/star-1.svg"
+            src="/listr_website/assets/images/template/star-1.svg"
           />
         </div>
         <div
@@ -31,7 +31,7 @@ export default function CareerHero() {
             height={95}
             alt="star-2"
             data-uc-svg=""
-            src="/assets/images/template/star-2.svg"
+            src="/listr_website/assets/images/template/star-2.svg"
           />
         </div>
       </div>
@@ -57,7 +57,7 @@ export default function CareerHero() {
                 <img
                   className="media-cover image uc-transition-scale-up uc-transition-opaque"
                   alt="Career"
-                  src="/assets/images/template/career.jpg"
+                  src="/listr_website/assets/images/template/career.jpg"
                   width="1500"
                   height="1000"
                 />

@@ -144,20 +144,20 @@ export const footerLinks4 = [
   {
     title: "Product",
     links: [
-      { href: "/#about", text: "About" },
-      { href: "/#pricing", text: "Pricing" },
-      { href: "/#features", text: "Features" },
-      { href: "/#clients_feedback", text: "Reviews" },
-      { href: "/#contact", text: "Contact Us" },
+      { href: "#about", text: "About" },
+      { href: "#pricing", text: "Pricing" },
+      { href: "#features", text: "Features" },
+      { href: "#clients_feedback", text: "Reviews" },
+      { href: "#contact", text: "Contact Us" },
     ],
   },
 
   {
     title: "Terms",
     links: [
-      { href: "/#faqs", text: "FAQ" },
-      { href: "/page-terms", text: "Terms of service" },
-      { href: "/page-privacy", text: "Privacy policy" },
+      { href: "#faqs", text: "FAQ" },
+      { href: "/listr_website/page-terms", text: "Terms of service" },
+      { href: "/listr_website/page-privacy", text: "Privacy policy" },
     ],
     extraClass: "d-none lg:d-block",
   },
@@ -166,7 +166,6 @@ export const footerLinks4 = [
 export const socialLinks = [
   { href: "#", iconClass: "unicon-logo-linkedin" },
   { href: "#", iconClass: "unicon-logo-facebook" },
-  { href: "#", iconClass: "unicon-logo-x-filled" },
   { href: "#", iconClass: "unicon-logo-instagram" },
   { href: "#", iconClass: "unicon-logo-youtube" },
 ];

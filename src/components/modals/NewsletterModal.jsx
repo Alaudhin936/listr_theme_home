@@ -58,7 +58,7 @@ export default function NewsletterModal() {
               <img
                 className="media-cover"
                 alt="Newsletter image"
-                src="/assets/images/common/newsletter.jpg"
+                src="/listr_website/assets/images/common/newsletter.jpg"
                 width="544"
                 height="660"
               />

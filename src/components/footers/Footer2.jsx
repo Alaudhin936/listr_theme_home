@@ -19,7 +19,7 @@ export default function Footer2() {
                         <img
                           className="w-32px text-primary"
                           alt="Lexend"
-                          src="/assets/images/common/logo-mark.svg"
+                          src="/listr_website/assets/images/common/logo-mark.svg"
                           width="34"
                           height="34"
                         />
@@ -36,7 +36,7 @@ export default function Footer2() {
                           className="text-gray-900 dark:text-white hover:text-opacity-70 transition-all duration-150"
                           alt="Google Play Store"
                           data-uc-svg=""
-                          src="/assets/images/common/playstore.svg"
+                          src="/listr_website/assets/images/common/playstore.svg"
                           width="135"
                           height="40"
                         />
@@ -46,7 +46,7 @@ export default function Footer2() {
                           className="text-gray-900 dark:text-white hover:text-opacity-70 transition-all duration-150"
                           alt="Apple Store"
                           data-uc-svg=""
-                          src="/assets/images/common/appstore.svg"
+                          src="/listr_website/assets/images/common/appstore.svg"
                           width="134"
                           height="40"
                         />

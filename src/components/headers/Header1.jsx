@@ -32,14 +32,14 @@ export default function Header1() {
                   <img
                     className="dark:d-none"
                     alt="Lexend"
-                    src="/assets/images/common/logo-light.svg"
+                    src="/listr_website/assets/images/common/logo-light.svg"
                     width="117"
                     height="40"
                   />
                   <img
                     className="d-none dark:d-block"
                     alt="Lexend"
-                    src="/assets/images/common/logo-dark.svg"
+                    src="/listr_website/assets/images/common/logo-dark.svg"
                     width="117"
                     height="40"
                   />

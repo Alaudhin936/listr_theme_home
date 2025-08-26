@@ -48,15 +48,13 @@ export default function Header3() {
   return (
     <header
       style={{ "--uc-nav-height": "80px !important" }}
-      className={`uc-header header-default uc-navbar-sticky-wrap z-999 uc-sticky ${
-        scrollingUp ? " uc-sticky-below uc-sticky-fixed headerFixed" : ""
-      }`}
+      className={`uc-header header-default uc-navbar-sticky-wrap z-999 uc-sticky ${scrollingUp ? " uc-sticky-below uc-sticky-fixed headerFixed" : ""
+        }`}
       data-uc-sticky="start: 100vh; show-on-up: true; animation: uc-animation-slide-top; sel-target: .uc-navbar-container; cls-active: uc-navbar-sticky; cls-inactive: uc-navbar-transparent; end: !*;"
     >
       <nav
-        className={`uc-navbar-container uc-navbar-float ft-tertiary z-1 ${
-          scrollingUp ? "uc-navbar-sticky" : "uc-navbar-transparent"
-        } `}
+        className={`uc-navbar-container uc-navbar-float ft-tertiary z-1 ${scrollingUp ? "uc-navbar-sticky" : "uc-navbar-transparent"
+          } `}
         data-anime="translateY: [-40, 0]; opacity: [0, 1]; easing: easeOutExpo; duration: 750; delay: 0;"
       >
         <div className="container max-w-xl">
@@ -74,14 +72,14 @@ export default function Header3() {
                   <img
                     className="dark:d-none"
                     alt="Lexend"
-                    src="/assets/images/common/logo-light.svg"
+                    src="/listr_website/assets/images/common/logo-light.svg"
                     width="117"
                     height="40"
                   />
                   <img
                     className="d-none dark:d-block"
                     alt="Lexend"
-                    src="/assets/images/common/logo-dark.svg"
+                    src="/listr_website/assets/images/common/logo-dark.svg"
                     width="117"
                     height="40"
                   />
@@ -102,9 +100,8 @@ export default function Header3() {
                     Request a demo
                   </a>
                   <div
-                    className={`uc-navbar-dropdown p-3 w-300px ft-primary text-unset fs-6 fw-normal p-0 hide-scrollbar rounded-2 overflow-hidden uc-drop ${
-                      isDDOpen ? "uc-open" : ""
-                    } `}
+                    className={`uc-navbar-dropdown p-3 w-300px ft-primary text-unset fs-6 fw-normal p-0 hide-scrollbar rounded-2 overflow-hidden uc-drop ${isDDOpen ? "uc-open" : ""
+                      } `}
                     data-uc-drop="mode: click; offset: 0; boundary: !.uc-navbar; animation: uc-animation-slide-top-small; duration: 150;"
                   >
                     <p className="fs-7">

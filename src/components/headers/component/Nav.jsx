@@ -58,7 +58,7 @@ export default function Nav() {
                               to={item.href}
                               className={
                                 pathname.split("/")[1] ==
-                                item.href.split("/")[1]
+                                  item.href.split("/")[1]
                                   ? "menuActive"
                                   : "inActiveMenu"
                               }
@@ -96,7 +96,7 @@ export default function Nav() {
                 <div className="ratio ratio-3x4 overflow-hidden rounded">
                   <img
                     alt="Let's build anything with Lexend!"
-                    src="/listr_website/assets/images/template/menu-banner.jpg"
+                    src="/listr_website/listr_website/assets/images/template/menu-banner.jpg"
                     width="544"
                     height="660"
                   />

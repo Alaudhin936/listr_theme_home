@@ -12,7 +12,7 @@ export default function Pricing() {
         <div
           className="position-cover opacity-70 bg-contain"
           style={{ backgroundPosition: "50% 85%" }}
-          data-src="/assets/images/template/pricing-06-bg-masked.png"
+          data-src="/listr_website/assets/images/template/pricing-06-bg-masked.png"
           data-uc-img=""
         />
         <div className="position-cover bg-gradient-to-t from-gray-800 via-transparent to-gray-900" />

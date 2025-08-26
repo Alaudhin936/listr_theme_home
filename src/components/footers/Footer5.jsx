@@ -1,7 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-
-import LanguageSelect from "../common/LanguageSelect";
 import { footerLinks4, socialLinks } from "@/data/footer";
 
 export default function Footer5() {
@@ -20,7 +18,7 @@ export default function Footer5() {
                           <img
                             className="text-primary"
                             alt="Lexend"
-                            src="/assets/images/Listr.svg"
+                            src="/listr_website/assets/images/Listr.svg"
                             width="117"
                             height="40"
                           />
@@ -30,7 +28,6 @@ export default function Footer5() {
                           happy in the world.
                         </p>
                       </div>
-                      <LanguageSelect />
                     </div>
                   </div>
                   {footerLinks4.map((section, index) => (
@@ -55,7 +52,15 @@ export default function Footer5() {
               </div>
               <div className="uc-footer-bottom panel vstack lg:hstack gap-4 justify-between text-center pt-4 lg:pt-6 border-top dark:text-white">
                 <p className="opacity-60">
-                  Listr © 2025, All rights reserved.
+                  Listr © 2025, All rights reserved. | Website Developed by{" "}
+                  <a
+                    href="https://www.spiders.asia/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-blue-500 hover:underline"
+                  >
+                    Spider Asia Sdn Bhd
+                  </a>
                 </p>
                 <ul className="nav-x justify-center gap-2 text-gray-300">
                   {socialLinks.map((link, index) => (
@@ -67,6 +72,7 @@ export default function Footer5() {
                   ))}
                 </ul>
               </div>
+
             </div>
           </div>
         </div>

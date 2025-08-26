@@ -20,7 +20,7 @@ export default function Resetpass1() {
                     <img
                       className="media-cover image"
                       alt="Hero login image"
-                      src="/assets/images/common/login.webp"
+                      src="/listr_website/assets/images/common/login.webp"
                       width="1500"
                       height="1000"
                     />
@@ -56,7 +56,7 @@ export default function Resetpass1() {
                     <img
                       className="w-32px lg:w-40px"
                       alt=""
-                      src="/assets/images/common/logo-mark.svg"
+                      src="/listr_website/assets/images/common/logo-mark.svg"
                       width="34"
                       height="34"
                     />
@@ -82,7 +82,7 @@ export default function Resetpass1() {
                         height={216}
                         alt="star-1"
                         data-uc-svg=""
-                        src="/assets/images/template/star-1.svg"
+                        src="/listr_website/assets/images/template/star-1.svg"
                       />
                     </div>
                     <div
@@ -93,7 +93,7 @@ export default function Resetpass1() {
                         className="w-24px text-gray-900 dark:text-white"
                         alt="star-2"
                         data-uc-svg=""
-                        src="/assets/images/template/star-2.svg"
+                        src="/listr_website/assets/images/template/star-2.svg"
                         width="69"
                         height="95"
                       />
@@ -105,14 +105,14 @@ export default function Resetpass1() {
                       <img
                         className="w-64px d-block dark:d-none"
                         alt="icon-internet"
-                        src="/assets/images/template/icon-internet.svg"
+                        src="/listr_website/assets/images/template/icon-internet.svg"
                         width="100"
                         height="100"
                       />
                       <img
                         className="w-64px d-none dark:d-block"
                         alt="icon-internet-dark"
-                        src="/assets/images/template/icon-internet-dark.svg"
+                        src="/listr_website/assets/images/template/icon-internet-dark.svg"
                         width="100"
                         height="100"
                       />
@@ -124,14 +124,14 @@ export default function Resetpass1() {
                       <img
                         className="w-64px d-block dark:d-none"
                         alt="icon-globe"
-                        src="/assets/images/template/icon-globe.svg"
+                        src="/listr_website/assets/images/template/icon-globe.svg"
                         width="100"
                         height="100"
                       />
                       <img
                         className="w-64px d-none dark:d-block"
                         alt="icon-globe-dark"
-                        src="/assets/images/template/icon-globe-dark.svg"
+                        src="/listr_website/assets/images/template/icon-globe-dark.svg"
                         width="100"
                         height="100"
                       />
@@ -143,14 +143,14 @@ export default function Resetpass1() {
                       <img
                         className="w-64px d-block dark:d-none"
                         alt="icon-diamond"
-                        src="/assets/images/template/icon-diamond.svg"
+                        src="/listr_website/assets/images/template/icon-diamond.svg"
                         width="100"
                         height="100"
                       />
                       <img
                         className="w-64px d-none dark:d-block"
                         alt="icon-diamond-dark"
-                        src="/assets/images/template/icon-diamond-dark.svg"
+                        src="/listr_website/assets/images/template/icon-diamond-dark.svg"
                         width="100"
                         height="100"
                       />
@@ -162,14 +162,14 @@ export default function Resetpass1() {
                       <img
                         className="w-64px d-block dark:d-none"
                         alt="icon-community"
-                        src="/assets/images/template/icon-community.svg"
+                        src="/listr_website/assets/images/template/icon-community.svg"
                         width="101"
                         height="87"
                       />
                       <img
                         className="w-64px d-none dark:d-block"
                         alt="icon-community-dark"
-                        src="/assets/images/template/icon-community-dark.svg"
+                        src="/listr_website/assets/images/template/icon-community-dark.svg"
                         width="100"
                         height="100"
                       />

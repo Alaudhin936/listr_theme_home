@@ -20,7 +20,7 @@ export default function Howworks() {
                         <img
                           className="media-cover image"
                           alt="image title"
-                          src="/assets/images/template/feature-image-03.jpg"
+                          src="/listr_website/assets/images/template/feature-image-03.jpg"
                           width="1200"
                           height="1200"
                         />
@@ -64,7 +64,7 @@ export default function Howworks() {
                         <img
                           className="media-cover image"
                           alt="image title"
-                          src="/assets/images/template/feature-image-01.jpg"
+                          src="/listr_website/assets/images/template/feature-image-01.jpg"
                           width="1200"
                           height="1200"
                         />
@@ -96,7 +96,7 @@ export default function Howworks() {
                                     className="icon icon-1 text-white image-filter-white"
                                     alt="feature-icon"
                                     data-uc-svg=""
-                                    src="/assets/images/common/icons/database.svg"
+                                    src="/listr_website/assets/images/common/icons/database.svg"
                                     width="24"
                                     height="24"
                                   />
@@ -119,7 +119,7 @@ export default function Howworks() {
                                     className="icon icon-1 text-white image-filter-white"
                                     alt="feature-icon"
                                     data-uc-svg=""
-                                    src="/assets/images/common/icons/line-chart.svg"
+                                    src="/listr_website/assets/images/common/icons/line-chart.svg"
                                     width="24"
                                     height="24"
                                   />

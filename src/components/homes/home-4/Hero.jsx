@@ -74,14 +74,14 @@ export default function Hero() {
                   <img
                     className="ltr:d-block rtl:d-none"
                     alt="hero-mockup"
-                    src="/assets/images/template/hero-mockup.png"
+                    src="/listr_website/assets/images/template/hero-mockup.png"
                     width="1492"
                     height="1250"
                   />
                   <img
                     className="ltr:d-none rtl:d-block"
                     alt="hero-mockup-rtl"
-                    src="/assets/images/template/hero-mockup-rtl.png"
+                    src="/listr_website/assets/images/template/hero-mockup-rtl.png"
                     width="1492"
                     height="1250"
                   />

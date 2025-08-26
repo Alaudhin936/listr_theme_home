@@ -66,7 +66,7 @@ export default function Testimonials() {
                               alt="star"
                               data-uc-svg=""
                               key={i}
-                              src="/assets/images/star.svg"
+                              src="/listr_website/assets/images/star.svg"
                               width="24"
                               height="25"
                             />

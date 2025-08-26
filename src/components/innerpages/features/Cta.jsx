@@ -28,14 +28,14 @@ export default function Cta() {
               <img
                 className="w-250px xl:w-300px d-block dark:d-none ltr:xl:me-7 rtl:xl:ms-7"
                 alt="charts"
-                src="/assets/images/template/charts.svg"
+                src="/listr_website/assets/images/template/charts.svg"
                 width="249"
                 height="201"
               />
               <img
                 className="w-250px xl:w-300px d-none dark:d-block ltr:xl:me-7 rtl:xl:ms-7"
                 alt="charts-dark"
-                src="/assets/images/template/charts-dark.svg"
+                src="/listr_website/assets/images/template/charts-dark.svg"
                 width="249"
                 height="201"
               />

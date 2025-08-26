@@ -18,21 +18,21 @@ export default function Support() {
                 <img
                   alt="Avatar-image"
                   className="w-48px h-48px sm:w-56px sm:h-56px xl:w-64px xl:h-64px rounded-circle border border-2 sm:border-3 border-secondary dark:border-gray-900"
-                  src="/assets/images/avatars/02.jpg"
+                  src="/listr_website/assets/images/avatars/02.jpg"
                   width="96"
                   height="96"
                 />
                 <img
                   alt="Avatar-image"
                   className="w-48px h-48px sm:w-56px sm:h-56px xl:w-64px xl:h-64px rounded-circle border border-2 sm:border-3 border-secondary dark:border-gray-900 ms-n2"
-                  src="/assets/images/avatars/02.png"
+                  src="/listr_website/assets/images/avatars/02.png"
                   width="150"
                   height="150"
                 />
                 <img
                   alt="Avatar-image"
                   className="w-48px h-48px sm:w-56px sm:h-56px xl:w-64px xl:h-64px rounded-circle border border-2 sm:border-3 border-secondary dark:border-gray-900 ms-n2"
-                  src="/assets/images/avatars/01.jpg"
+                  src="/listr_website/assets/images/avatars/01.jpg"
                   width="96"
                   height="96"
                 />

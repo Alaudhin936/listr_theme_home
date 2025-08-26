@@ -5,7 +5,7 @@ export const integrations = [
     category: "Productivity",
     description:
       "Notify your teammates of the latest activities with instant Slack messages.",
-    imageUrl: "/assets/images/template/tool-slack.svg",
+    imageUrl: "/listr_website/assets/images/template/tool-slack.svg",
     imageAlt: "Slack",
   },
   {
@@ -14,7 +14,7 @@ export const integrations = [
     category: "CRM",
     description:
       "Leave a lasting impression all done inside Salesforce CPQ platform.",
-    imageUrl: "/assets/images/template/tool-salesforce.svg",
+    imageUrl: "/listr_website/assets/images/template/tool-salesforce.svg",
     imageAlt: "Salesforce",
   },
   {
@@ -23,7 +23,7 @@ export const integrations = [
     category: "Payment",
     description:
       "Collect credit card and ACH payments within your sales documents.",
-    imageUrl: "/assets/images/template/tool-stripe.svg",
+    imageUrl: "/listr_website/assets/images/template/tool-stripe.svg",
     imageAlt: "Stripe",
   },
   {
@@ -32,7 +32,7 @@ export const integrations = [
     category: "Payment",
     description:
       "Provide a world-class checkout experience for your customers.",
-    imageUrl: "/assets/images/template/tool-paypal.svg",
+    imageUrl: "/listr_website/assets/images/template/tool-paypal.svg",
     imageAlt: "PayPal",
   },
   {
@@ -41,7 +41,7 @@ export const integrations = [
     category: "CRM",
     description:
       "Expand the ROI from your CRM and unlock easy generation and capabilities.",
-    imageUrl: "/assets/images/template/tool-hubspot.svg",
+    imageUrl: "/listr_website/assets/images/template/tool-hubspot.svg",
     imageAlt: "HubSpot",
   },
   {
@@ -49,7 +49,7 @@ export const integrations = [
     name: "Zapier",
     category: "Integration platforms",
     description: "Create custom, automated workflows using your favorite Zaps.",
-    imageUrl: "/assets/images/template/tool-zapier.svg",
+    imageUrl: "/listr_website/assets/images/template/tool-zapier.svg",
     imageAlt: "Zapier",
   },
 ];

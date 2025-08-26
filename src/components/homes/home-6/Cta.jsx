@@ -31,7 +31,7 @@ export default function Cta() {
               <img
                 className="image"
                 alt="builder-tools"
-                src="/assets/images/template/home-06-builder-tools.png"
+                src="/listr_website/assets/images/template/home-06-builder-tools.png"
                 width="1280"
                 height="800"
               />

@@ -17,7 +17,7 @@ export default function Pricing() {
         >
           <img
             className="w-32px text-gray-900 dark:text-white"
-            src="/assets/images/template/star-1.svg"
+            src="/listr_website/assets/images/template/star-1.svg"
             width={193}
             height={216}
             alt="star-1"
@@ -30,7 +30,7 @@ export default function Pricing() {
         >
           <img
             className="w-24px text-gray-900 dark:text-white"
-            src="/assets/images/template/star-2.svg"
+            src="/listr_website/assets/images/template/star-2.svg"
             width={69}
             height={95}
             alt="star-2"
@@ -106,11 +106,10 @@ export default function Pricing() {
                             <div className="vstack gap-1 justify-center text-center mt-3">
                               <Link
                                 to="/page-contact"
-                                className={`btn btn-md sm:btn-sm lg:btn-md ${
-                                  tier.title === "Enterprise"
+                                className={`btn btn-md sm:btn-sm lg:btn-md ${tier.title === "Enterprise"
                                     ? "btn-dark"
                                     : "btn-primary"
-                                } text-white`}
+                                  } text-white`}
                               >
                                 {tier.linkText}
                               </Link>
@@ -125,11 +124,10 @@ export default function Pricing() {
                             <span className="fs-6 fw-bold dark:text-white">
                               {tier.title === "Essentials"
                                 ? "Key features:"
-                                : `Everything in ${
-                                    tier.title === "Business"
-                                      ? "Essentials"
-                                      : "Business"
-                                  }, plus:`}
+                                : `Everything in ${tier.title === "Business"
+                                  ? "Essentials"
+                                  : "Business"
+                                }, plus:`}
                             </span>
                             {tier.features.map((feature, idx) => (
                               <div key={idx} className="hstack gap-1 fs-7">

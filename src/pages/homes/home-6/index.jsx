@@ -92,7 +92,7 @@ export default function HomePage6() {
                                   <img
                                     className="media-cover image"
                                     alt="Share tools quickly and confidently in minutes"
-                                    src="/assets/images/lands/home_land.jpg"
+                                    src="/listr_website/assets/images/lands/home_land.jpg"
                                     width="1200"
                                     height="1200"
                                   />
@@ -129,7 +129,7 @@ export default function HomePage6() {
                                   <img
                                     className="media-cover image"
                                     alt="Connect every part of your entire business"
-                                    src="/assets/images/lands/manage_property.jpg"
+                                    src="/listr_website/assets/images/lands/manage_property.jpg"
                                     width="1200"
                                     height="1200"
                                   />
@@ -191,7 +191,7 @@ export default function HomePage6() {
           <Pricing />
           <Testimonials />
           <Faq />
-          <Contact1/>
+          <Contact1 />
         </div>
         <Footer5 />
       </div>

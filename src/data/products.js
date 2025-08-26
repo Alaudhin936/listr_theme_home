@@ -2,7 +2,7 @@ export const products = [
   {
     id: 1,
     name: "Elegant Watch",
-    image: "/assets/images/common/products/img-01.jpg",
+    image: "/listr_website/assets/images/common/products/img-01.jpg",
     alt: "Elegant Watch",
     discount: "51%",
     oldPrice: 99,
@@ -12,7 +12,7 @@ export const products = [
   {
     id: 2,
     name: "Hemp Seed",
-    image: "/assets/images/common/products/img-02.jpg",
+    image: "/listr_website/assets/images/common/products/img-02.jpg",
     alt: "Hemp Seed",
     discount: null,
     oldPrice: null,
@@ -22,7 +22,7 @@ export const products = [
   {
     id: 3,
     name: "White Classic Watch",
-    image: "/assets/images/common/products/img-03.jpg",
+    image: "/listr_website/assets/images/common/products/img-03.jpg",
     alt: "White Classic Watch",
     discount: "67%",
     oldPrice: 89,
@@ -32,7 +32,7 @@ export const products = [
   {
     id: 4,
     name: "Stylish Starbucks",
-    image: "/assets/images/common/products/img-04.jpg",
+    image: "/listr_website/assets/images/common/products/img-04.jpg",
     alt: "Stylish Starbucks",
     discount: null,
     oldPrice: null,
@@ -42,7 +42,7 @@ export const products = [
   {
     id: 5,
     name: "Black AirTag",
-    image: "/assets/images/common/products/img-05.jpg",
+    image: "/listr_website/assets/images/common/products/img-05.jpg",
     alt: "Black AirTag",
     discount: null,
     oldPrice: null,
@@ -52,7 +52,7 @@ export const products = [
   {
     id: 6,
     name: "Modern Headsets",
-    image: "/assets/images/common/products/img-06.jpg",
+    image: "/listr_website/assets/images/common/products/img-06.jpg",
     alt: "Modern Headsets",
     discount: null,
     oldPrice: null,
@@ -62,7 +62,7 @@ export const products = [
   {
     id: 7,
     name: "Laptop Cover",
-    image: "/assets/images/common/products/img-07.jpg",
+    image: "/listr_website/assets/images/common/products/img-07.jpg",
     alt: "Laptop Cover",
     discount: "70%",
     oldPrice: 80,
@@ -72,7 +72,7 @@ export const products = [
   {
     id: 8,
     name: "Disney Toys",
-    image: "/assets/images/common/products/img-08.jpg",
+    image: "/listr_website/assets/images/common/products/img-08.jpg",
     alt: "Disney Toys",
     discount: "75%",
     oldPrice: 20,
@@ -82,7 +82,7 @@ export const products = [
   {
     id: 9,
     name: "Screen Axe",
-    image: "/assets/images/common/products/img-09.jpg",
+    image: "/listr_website/assets/images/common/products/img-09.jpg",
     alt: "Screen Axe",
     discount: "50%",
     oldPrice: 38,
@@ -92,7 +92,7 @@ export const products = [
   {
     id: 10,
     name: "Airpods Pro",
-    image: "/assets/images/common/products/img-10.jpg",
+    image: "/listr_website/assets/images/common/products/img-10.jpg",
     alt: "Airpods Pro",
     discount: "30%",
     oldPrice: 70,
@@ -102,7 +102,7 @@ export const products = [
   {
     id: 11,
     name: "USB Cable",
-    image: "/assets/images/common/products/img-11.jpg",
+    image: "/listr_website/assets/images/common/products/img-11.jpg",
     alt: "USB Cable",
     discount: "80%",
     oldPrice: 5,
@@ -112,7 +112,7 @@ export const products = [
   {
     id: 12,
     name: "Stylish Decoration",
-    image: "/assets/images/common/products/img-12.jpg",
+    image: "/listr_website/assets/images/common/products/img-12.jpg",
     alt: "Stylish Decoration",
     discount: null,
     oldPrice: null,
@@ -122,7 +122,7 @@ export const products = [
   {
     id: 13,
     name: "Elegant Tree",
-    image: "/assets/images/common/products/img-13.jpg",
+    image: "/listr_website/assets/images/common/products/img-13.jpg",
     alt: "Elegant Tree",
     discount: "50%",
     oldPrice: 50,
@@ -132,7 +132,7 @@ export const products = [
   {
     id: 14,
     name: "Classic Printer",
-    image: "/assets/images/common/products/img-14.jpg",
+    image: "/listr_website/assets/images/common/products/img-14.jpg",
     alt: "Classic Printer",
     discount: null,
     oldPrice: null,
@@ -142,7 +142,7 @@ export const products = [
   {
     id: 15,
     name: "Sportive Shoes",
-    image: "/assets/images/common/products/img-15.jpg",
+    image: "/listr_website/assets/images/common/products/img-15.jpg",
     alt: "Sportive Shoes",
     discount: "20%",
     oldPrice: 100,
@@ -152,7 +152,7 @@ export const products = [
   {
     id: 16,
     name: "Old School Camera",
-    image: "/assets/images/common/products/img-16.jpg",
+    image: "/listr_website/assets/images/common/products/img-16.jpg",
     alt: "Old School Camera",
     discount: null,
     oldPrice: null,

@@ -3,19 +3,19 @@ export const testimonials = [
     quote: ``,
     name: "Rohit S., Seller",
     position: "Seller",
-    imgSrc: "/assets/images/portrait/01.jpg",
+    imgSrc: "/listr_website/assets/images/portrait/01.jpg",
   },
   {
     quote: `“I found the perfect plot through their hotlist. The process was smooth, and the agent guided me every step of the way.”`,
     name: "Anjali K.",
     position: "Buyer",
-    imgSrc: "/assets/images/portrait/02.jpg",
+    imgSrc: "/listr_website/assets/images/portrait/02.jpg",
   },
   {
     quote: `“The dashboard makes it simple to manage multiple properties at once. I can track everything without confusion”`,
     name: "Vikram P., Broker",
     position: "Director of Sales Operations",
-    imgSrc: "/assets/images/portrait/03.jpg",
+    imgSrc: "/listr_website/assets/images/portrait/03.jpg",
   },
 ];
 export const slidesData = [
@@ -25,7 +25,7 @@ export const slidesData = [
       "Listing my land was never this easy! The agents handled everything professionally, and I sold faster than I expected.",
     name: "Rohit S.",
     title: "Seller",
-    profilePic:"/assets/images/profiles/profile-1.jpg"
+    profilePic: "/listr_website/assets/images/profiles/profile-1.jpg"
   },
   {
     rating: 5,
@@ -33,7 +33,7 @@ export const slidesData = [
       "I found the perfect plot through the hotlist. The process was smooth, and the agent guided me every step of the way.",
     name: "Anjali K.",
     title: "Buyer",
-     profilePic:"/assets/images/profiles/profile-2.jpg"
+    profilePic: "/listr_website/assets/images/profiles/profile-2.jpg"
   },
   {
     rating: 5,
@@ -41,7 +41,7 @@ export const slidesData = [
       "Managing multiple properties has become effortless. I can track all listings and deals from one dashboard.",
     name: "Vikram P.",
     title: "Broker",
-     profilePic:"/assets/images/profiles/profile-3.jpg"
+    profilePic: "/listr_website/assets/images/profiles/profile-3.jpg"
   },
   {
     rating: 5,
@@ -49,7 +49,7 @@ export const slidesData = [
       "The platform is very transparent. Every property I listed or bought was verified and ready to sell.",
     name: "Sneha M.",
     title: "Agent",
-     profilePic:"/assets/images/profiles/profile-4.jpg"
+    profilePic: "/listr_website/assets/images/profiles/profile-4.jpg"
   },
 
 ];
@@ -84,66 +84,66 @@ export const reviews = [
 
 export const testimonials2 = [
   {
-    brandImg: "/assets/images/brands/brand-07.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-07.svg",
     testimonial:
       "“We’re looking for people who share our vision! Most of our time used to be taken up by alternate administrative work whereas now we can focus on building out to help our employees.”",
-    authorImg: "/assets/images/avatars/01.png",
+    authorImg: "/listr_website/assets/images/avatars/01.png",
     authorName: "Mark Zellers",
     authorRole: "CEO, Co-Founder",
   },
   {
-    brandImg: "/assets/images/brands/brand-06.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-06.svg",
     testimonial:
       "“This powerful tool eliminates the need to leave Salesforce to get things done as I can create a custom proposal with dynamic pricing tables, and get approval from my boss all within 36 minutes.”",
-    authorImg: "/assets/images/avatars/04.png",
+    authorImg: "/listr_website/assets/images/avatars/04.png",
     authorName: "Natalia Larsson",
     authorRole: "Director of Sales",
   },
   {
-    brandImg: "/assets/images/brands/brand-08.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-08.svg",
     testimonial:
       "“We are based in Europe and the latest Data Protection Regulation forces us to look for service suppliers that comply with this regulation and as we look to create our website and this builder just outstanding!”",
-    authorImg: "/assets/images/avatars/03.png",
+    authorImg: "/listr_website/assets/images/avatars/03.png",
     authorName: "Sarah Edrissi",
     authorRole: "Lead Marketing",
   },
   {
-    brandImg: "/assets/images/brands/brand-01.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-01.svg",
     testimonial:
       "“We’re looking for people who share our vision! Most of our time used to be taken up by alternate administrative work whereas now we can focus on building out to help our employees.”",
-    authorImg: "/assets/images/avatars/08.png",
+    authorImg: "/listr_website/assets/images/avatars/08.png",
     authorName: "Anna Yon",
     authorRole: "Senior UI/UX Designer",
   },
   {
-    brandImg: "/assets/images/brands/brand-02.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-02.svg",
     testimonial:
       "“We’re looking for people who share our vision! Most of our time used to be taken up by alternate administrative work whereas now we can focus on building out to help our employees.”",
-    authorImg: "/assets/images/avatars/01.png",
+    authorImg: "/listr_website/assets/images/avatars/01.png",
     authorName: "Mark Zellers",
     authorRole: "CEO, Co-Founder",
   },
   {
-    brandImg: "/assets/images/brands/brand-03.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-03.svg",
     testimonial:
       "“This powerful tool eliminates the need to leave Salesforce to get things done as I can create a custom proposal with dynamic pricing tables, and get approval from my boss all within 36 minutes.”",
-    authorImg: "/assets/images/avatars/04.png",
+    authorImg: "/listr_website/assets/images/avatars/04.png",
     authorName: "Natalia Larsson",
     authorRole: "Director of Sales",
   },
   {
-    brandImg: "/assets/images/brands/brand-04.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-04.svg",
     testimonial:
       "“We are based in Europe and the latest Data Protection Regulation forces us to look for service suppliers that comply with this regulation and as we look to create our website and this builder just outstanding!”",
-    authorImg: "/assets/images/avatars/03.png",
+    authorImg: "/listr_website/assets/images/avatars/03.png",
     authorName: "Sarah Edrissi",
     authorRole: "Lead Marketing",
   },
   {
-    brandImg: "/assets/images/brands/brand-05.svg",
+    brandImg: "/listr_website/assets/images/brands/brand-05.svg",
     testimonial:
       "“We’re looking for people who share our vision! Most of our time used to be taken up by alternate administrative work whereas now we can focus on building out to help our employees.”",
-    authorImg: "/assets/images/avatars/08.png",
+    authorImg: "/listr_website/assets/images/avatars/08.png",
     authorName: "Anna Yon",
     authorRole: "Senior UI/UX Designer",
   },
@@ -151,28 +151,28 @@ export const testimonials2 = [
 
 export const testimonials3 = [
   {
-    brandImgSrc: "/assets/images/brands/brand-07.svg",
+    brandImgSrc: "/listr_website/assets/images/brands/brand-07.svg",
     brandImgAlt: "Brand",
     text: "“We’re looking for people who share our vision! most of our time used to be taken up by most of alternate administrative work whereas now we can focus on building out to help our employees.”",
-    avatarImgSrc: "/assets/images/avatars/01.png",
+    avatarImgSrc: "/listr_website/assets/images/avatars/01.png",
     avatarImgAlt: "Mark Zellers",
     name: "Mark Zellers",
     position: "CEO, Co-Founder.",
   },
   {
-    brandImgSrc: "/assets/images/brands/brand-06.svg",
+    brandImgSrc: "/listr_website/assets/images/brands/brand-06.svg",
     brandImgAlt: "Brand",
     text: "“This powerful tool eliminates the need to leave Salesforce to get things done as I can create a custom proposal with dynamic pricing tables, and get approval from my boss all within 36 minutes.”",
-    avatarImgSrc: "/assets/images/avatars/04.png",
+    avatarImgSrc: "/listr_website/assets/images/avatars/04.png",
     avatarImgAlt: "Natalia Larsson",
     name: "Natalia Larsson",
     position: "Director of Sales",
   },
   {
-    brandImgSrc: "/assets/images/brands/brand-08.svg",
+    brandImgSrc: "/listr_website/assets/images/brands/brand-08.svg",
     brandImgAlt: "Brand",
     text: "“We are based in Europe and the latest Data Protection Regulation forces us to look for service suppliers that comply with this regulation and as we look to create our website and this builder just outstanding!”",
-    avatarImgSrc: "/assets/images/avatars/03.png",
+    avatarImgSrc: "/listr_website/assets/images/avatars/03.png",
     avatarImgAlt: "Sarah Edrissi",
     name: "Sarah Edrissi",
     position: "Lead Marketing",

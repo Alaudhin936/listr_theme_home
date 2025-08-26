@@ -32,7 +32,7 @@ export default function ShopDetails1({ product }) {
             <div>
               {/* <div className="product-gallery panel">
                             <figure className="featured-image m-0 rounded ratio ratio-1x1  uc-transition-toggle overflow-hidden">
-    <img className="media-cover image uc-transition-scale-up uc-transition-opaque"  alt="Disney Toys"    src="/assets/images/common/products/img-08.jpg" width="1280" height="1707" />
+    <img className="media-cover image uc-transition-scale-up uc-transition-opaque"  alt="Disney Toys"    src="/listr_website/assets/images/common/products/img-08.jpg" width="1280" height="1707" />
         </figure>
                         </div> */}
               <ProductSlide />

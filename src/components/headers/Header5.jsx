@@ -54,20 +54,20 @@ export default function Header5() {
                     {(scrolledPast) ? <img
                       className="dark:d-none"
                       alt="Lexend"
-                      src="/assets/images/listr_black.svg"
+                      src="/listr_website/assets/images/listr_black.svg"
                       width="90"
                       height="50"
                     /> : <img
                       className="dark:d-none"
                       alt="Lexend"
-                      src="/assets/images/Listr.svg"
+                      src="/listr_website/assets/images/Listr.svg"
                       width="90"
                       height="50"
                     />}
                     <img
                       className="d-none dark:d-block"
                       alt="Lexend"
-                      src="/assets/images/Listr.svg"
+                      src="/listr_website/assets/images/Listr.svg"
                       width="90"
                       height="50"
                     />
@@ -97,7 +97,7 @@ export default function Header5() {
                 </div>
                 <div className="dropdown">
                   <button className="btn btn-sm btn-primary text-white text-none d-none lg:d-inline-flex dropdown-btn">Start Free Trial ▾</button>
-                  <div className="dropdown-content" style={{color:"black"}}>
+                  <div className="dropdown-content" style={{ color: "black" }}>
                     <a href="https://spiderdesk.asia/listr/agency/signup">Agency Signup</a>
                     <a href="https://spiderdesk.asia/listr/agent/register">Agent Signup</a>
                   </div>

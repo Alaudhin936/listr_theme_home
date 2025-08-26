@@ -4,6 +4,8 @@ import Footer2 from "@/components/footers/Footer2";
 import Breadcumb from "@/components/otherPages/Breadcumb";
 import Terms from "@/components/otherPages/Terms";
 import MetaComponent from "@/components/common/MetaComponent";
+import Footer5 from "@/components/footers/Footer5";
+import { Link } from "react-router-dom";
 const metadata = {
   title:
     "Terms || Lexend - Full-featured, professional-looking software, saas and startup reactjs template.",
@@ -14,14 +16,13 @@ export default function TermsPage() {
   return (
     <>
       <MetaComponent meta={metadata} />
-      <div className="page-wrapper uni-body panel bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-200 overflow-x-hidden bp-xs bp-sm bp-md bp-lg bp-xl bp-xxl dom-ready">
-        <Header2 />
-        <div id="wrapper" className="wrap">
-          <Breadcumb />
-          <Terms />
-        </div>
-        <Footer2 />
+
+      <div id="button-wrapper">
+        <a href="/listr_website/"><button className="btn btn-primary">Back</button></a>
       </div>
+
+      <Terms />
+
     </>
   );
 }

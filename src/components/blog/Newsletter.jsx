@@ -45,14 +45,14 @@ export default function Newsletter() {
                 <img
                   className="w-250px lg:w-300px xl:w-400px d-block dark:d-none"
                   alt="newsletter"
-                  src="/assets/images/template/newsletter.svg"
+                  src="/listr_website/assets/images/template/newsletter.svg"
                   width="500"
                   height="372"
                 />
                 <img
                   className="w-250px lg:w-300px xl:w-400px d-none dark:d-block"
                   alt="newsletter-dark"
-                  src="/assets/images/template/newsletter-dark.svg"
+                  src="/listr_website/assets/images/template/newsletter-dark.svg"
                   width="500"
                   height="372"
                 />

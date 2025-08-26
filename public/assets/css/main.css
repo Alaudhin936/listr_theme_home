@@ -19,6 +19,13 @@
     display: inline-block;
 }
 
+#button-wrapper {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; 
+  top:"50px";    /* vertical center */
+  height: 10vh;           /* full viewport height */
+}
 .dropdown-btn {
     background: #12715b;
     /* primary color */

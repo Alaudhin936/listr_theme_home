@@ -17,7 +17,7 @@ export default function About() {
             height={216}
             alt="star-1"
             data-uc-svg=""
-            src="/assets/images/template/star-1.svg"
+            src="/listr_website/assets/images/template/star-1.svg"
           />
         </div>
         <div
@@ -30,7 +30,7 @@ export default function About() {
             height={95}
             alt="star-2"
             data-uc-svg=""
-            src="/assets/images/template/star-2.svg"
+            src="/listr_website/assets/images/template/star-2.svg"
           />
         </div>
       </div>
@@ -45,10 +45,10 @@ export default function About() {
                 About Listr.
               </h1>
               <p className="fs-6 md:fs-5 text-dark dark:text-white text-opacity-70">
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum aut aperiam doloremque, 
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Illum aut aperiam doloremque,
                 facere, blanditiis iusto ipsum non adipisci praesentium nemo
-                 vero iure error eveniet exercitationem? Minus eaque iste eum accusamus. 
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi mollitia officia, saepe nesciunt unde tempore. Aliquid vel similique eveniet necessitatibus sapiente, eum mollitia hic. Aperiam velit dolor esse excepturi accusamus.
+                vero iure error eveniet exercitationem? Minus eaque iste eum accusamus.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi mollitia officia, saepe nesciunt unde tempore. Aliquid vel similique eveniet necessitatibus sapiente, eum mollitia hic. Aperiam velit dolor esse excepturi accusamus.
               </p>
             </div>
             <div className="panel row child-cols-12 col-match g-1 sm:g-2">
@@ -73,7 +73,7 @@ export default function About() {
                     <img
                       className="media-cover image"
                       alt="About image"
-                      src="/assets/images/lands/for_sale.png"
+                      src="/listr_website/assets/images/lands/for_sale.png"
                       width="1000"
                       height="667"
                     />
@@ -83,14 +83,14 @@ export default function About() {
                   <img
                     className="w-200px xl:w-250px d-block dark:d-none"
                     alt="empathing"
-                    src="/assets/images/template/empathing.svg"
+                    src="/listr_website/assets/images/template/empathing.svg"
                     width="278"
                     height="229"
                   />
                   <img
                     className="w-200px xl:w-250px d-none dark:d-block"
                     alt="empathing-dark"
-                    src="/assets/images/template/empathing-dark.svg"
+                    src="/listr_website/assets/images/template/empathing-dark.svg"
                     width="278"
                     height="229"
                   />

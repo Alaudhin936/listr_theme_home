@@ -26,14 +26,14 @@ export default function Testimonials() {
                             <img
                               className="w-128px dark:d-none"
                               alt="Brand"
-                              src="/assets/images/brands/brand-01.svg"
+                              src="/listr_website/assets/images/brands/brand-01.svg"
                               width="165"
                               height="48"
                             />
                             <img
                               className="w-128px d-none dark:d-inline-flex"
                               alt="Brand"
-                              src="/assets/images/brands/brand-01-dark.svg"
+                              src="/listr_website/assets/images/brands/brand-01-dark.svg"
                               width="165"
                               height="48"
                             />

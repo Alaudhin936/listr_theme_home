@@ -13,7 +13,7 @@ export default function Breadcumb2({ product }) {
             <img
               alt="icon"
               className="me-1"
-              src="/assets/images/common/icons/home.svg"
+              src="/listr_website/assets/images/common/icons/home.svg"
               width="18"
               height="18"
             />

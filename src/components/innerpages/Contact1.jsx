@@ -19,7 +19,7 @@ export default function Contact1() {
     setStatus("Sending...");
     try {
       setFormData({ name: "", email: "", subject: "", message: "" });
-      const response = await axios.post("https://spiderdesk.asia/listr/api/contact", formData );
+      const response = await axios.post("https://spiderdesk.asia/listr/api/contact", formData);
       if (response.data.success) {
         setStatus("Message sent successfully!");
         setFormData({ name: "", email: "", subject: "", message: "" });
@@ -47,7 +47,7 @@ export default function Contact1() {
             height={216}
             alt="star-1"
             data-uc-svg=""
-            src="/assets/images/template/star-1.svg"
+            src="/listr_website/assets/images/template/star-1.svg"
           />
         </div>
         <div
@@ -60,7 +60,7 @@ export default function Contact1() {
             height={95}
             alt="star-2"
             data-uc-svg=""
-            src="/assets/images/template/star-2.svg"
+            src="/listr_website/assets/images/template/star-2.svg"
           />
         </div>
       </div>
@@ -88,7 +88,7 @@ export default function Contact1() {
                       <img
                         className="media-cover image"
                         alt="Hero image"
-                        src="/assets/images/template/contact_page.jpg"
+                        src="/listr_website/assets/images/template/contact_page.jpg"
                         width="1500"
                         height="1000"
                       />
